@@ -40,6 +40,23 @@ para a branch `main` e é dividido em dois jobs:
 - **delivery** — só roda em push para `main` e apenas se o job `ci` for
   bem-sucedido (`needs: ci`); ele monta e publica o artefato de entrega.
 
+## Evidências
+
+**Execução com sucesso (push em `main`)** — os dois jobs, `Continuous
+Integration` e `Continuous Delivery`, rodam e o artefato `calculadora-python`
+é publicado:
+
+![Pipeline com sucesso](docs/screenshots/pipeline-sucesso.png)
+
+**Regressão proposital ("quebre o pipeline")** — foi aberto o
+[PR #1](https://github.com/rafalves106/ci-cd-python/pull/1) a partir da
+branch `regressao-quebra-pipeline`, alterando `somar()` para retornar `a - b`.
+O job `Continuous Integration` falha em `test_somar` e, por causa de
+`needs: ci`, o job `Continuous Delivery` sequer é executado (ícone de
+"skipped"):
+
+![Pipeline com falha proposital](docs/screenshots/pipeline-falha.png)
+
 ## Perguntas
 
 **1. O que representa a etapa de CI neste projeto?**

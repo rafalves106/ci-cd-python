@@ -3,6 +3,8 @@
 Projeto de laboratório da disciplina de Garantia de Software, demonstrando um
 pipeline de Continuous Integration e Continuous Delivery com GitHub Actions.
 
+Repositório: https://github.com/rafalves106/ci-cd-python
+
 ## Dupla
 
 | Nome | RA |

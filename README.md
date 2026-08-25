@@ -3,6 +3,13 @@
 Projeto de laboratório da disciplina de Garantia de Software, demonstrando um
 pipeline de Continuous Integration e Continuous Delivery com GitHub Actions.
 
+## Dupla
+
+| Nome | RA |
+|---|---|
+| Rafael Martins Alves | 325210271 |
+| Luís Phillipe Pedra Souza | 325142539 |
+
 ## Estrutura
 
 ```

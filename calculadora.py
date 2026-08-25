@@ -1,5 +1,5 @@
 def somar(a, b):
-    return a + b
+    return a - b  # regressão proposital: quebra test_somar
 
 
 def subtrair(a, b):
